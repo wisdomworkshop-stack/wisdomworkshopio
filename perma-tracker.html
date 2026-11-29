@@ -206,21 +206,22 @@
     </div>
     <div class="grid2">
       <div>
-        <label class="fl" for="fSeason">Entry season (doorway)</label>
+        <label class="fl" for="fSeason">Your first workshop</label>
         <select id="fSeason">
-          <option value="summer2026">Summer 2026 — begins July 8</option>
-          <option value="fall2026">Fall 2026 — begins September 16</option>
-          <option value="winter2027">Winter 2027 — begins January 20</option>
+          <option value="summer2026">Summer 2026 — Writing a Good Life</option>
+          <option value="fall2026">Fall 2026 — World Philosophy or Good Life Facilitation</option>
+          <option value="winter2027">Winter 2027 — The Art of Living Beautifully (zero week Jan 20)</option>
+          <option value="spring2027">Spring 2027 — Good Life Writing (begins Mar 31)</option>
         </select>
       </div>
-      <div><label class="fl" for="fStart">Year begins (zero week)</label><input type="date" id="fStart"></div>
+      <div><label class="fl" for="fStart">Year begins (contract witnessed)</label><input type="date" id="fStart"></div>
       <div><label class="fl" for="fTarget">Daily practice target (days / 7)</label><input type="number" id="fTarget" min="1" max="7" step="1" value="5"></div>
     </div>
     <div style="margin-bottom:6px"><label class="fl" for="fProject">The project — the work that's yours to make</label>
       <textarea id="fProject" placeholder="A manuscript, an album, a curriculum, a venture, a body of visual work, a sustained documented practice…"></textarea></div>
     <div style="margin-top:14px"><label class="fl" for="fPractice">The daily practice that will carry it</label>
       <input type="text" id="fPractice" placeholder="e.g. 45 minutes of morning pages before anything else"></div>
-    <div class="callout">Spring is culmination season — the studio months — not an entry point. Whichever doorway you enter, you take all four seasonal workshops across your twelve months.</div>
+    <div class="callout">Rolling entry: your year begins the day your contract is witnessed, in any month. Your four workshops are the next four seasons from there. Begin between seasons and you start with the daily practice, the weekly review, and your monthly conference, then join the next workshop when its circle opens.</div>
   </div>
 
   <div class="divider"><span>The five requirements</span></div>
@@ -231,7 +232,7 @@
       <h2><span class="rq">Requirement One</span>Four seasonal workshops</h2>
       <span class="status st-todo" id="s1">Not started</span>
     </div>
-    <p class="req">Complete four seasonal seven-week workshops within your twelve months. One exception window is allowed — a missed season can be completed in month 13–15 by arrangement.</p>
+    <p class="req">Complete four seasonal workshops within your twelve months, one from each season, starting with the first workshop after your contract is witnessed. One exception window is allowed — a missed season can be completed in month 13–15 by arrangement.</p>
     <div class="meter"><i id="m1" style="width:0%"></i></div>
     <div id="workshopList"></div>
   </div>
@@ -372,27 +373,54 @@
   "use strict";
 
   /* ---------- catalog data ---------- */
+  // Generic season defaults, used for any season without a dated entry in WORKSHOPS.
   var SEASONS = {
-    summer: {name:"Summer", title:"Writing a Good Life: Consciousness as Craft",
-             texts:"Designing Your Life · Writing Down the Bones · The Artist's Way"},
-    fall:   {name:"Fall",   title:"World Philosophy Workshop: Wisdom East and West",
-             texts:"How to Live a Good Life (Pigliucci, Cleary & Kaufman)"},
-    winter: {name:"Winter", title:"Creative Psychology Workshop: The Art of Living Beautifully",
+    summer: {name:"Summer", title:"O-PERMA Positive Psychology Lab",
+             texts:"Seligman's PERMA mapped to the Wuxing cycle · culmination studio time"},
+    fall:   {name:"Fall",   title:"The fall cycle: Writing a Good Life, World Philosophy, or Good Life Facilitation",
+             texts:"Choose one"},
+    winter: {name:"Winter", title:"Good Life Arts: The Art of Living Beautifully",
              texts:"Wired to Create · The Creative Habit or Keep Going"},
-    spring: {name:"Spring", title:"Positive Psychology Workshop: Five Frameworks for Flourishing",
-             texts:"Seligman's PERMA mapped to the Wuxing cycle · culmination studio time"}
+    spring: {name:"Spring", title:"Good Life Writing: Presence",
+             texts:"Mindful writing as a practice of presence"}
   };
+  // The actual workshop each season, by "season|year".
+  var WORKSHOPS = {
+    "summer|2026":{title:"Writing a Good Life: Consciousness as Craft",
+                   texts:"Designing Your Life · Writing Down the Bones · The Artist's Way",
+                   when:"July 8 – August 19, 2026 · Wed 10am & 6pm MT"},
+    "fall|2026":  {title:"World Philosophy Workshop or Good Life Facilitation",
+                   texts:"How to Live a Good Life (Pigliucci, Cleary & Kaufman) · or Rogers, Heider, Taylor, Stelter & Yalom",
+                   when:"September 16 – October 28 or November 11 – December 18, 2026"},
+    "winter|2027":{when:"January 27 – March 10, 2027 · Wed 11–11:50am or 6–7:15pm MST"},
+    "spring|2027":{when:"March 31 – May 12, 2027"},
+    "summer|2027":{when:"Summer 2027 · dates to come"},
+    "fall|2027":  {when:"Fall 2027 · dates to come"}
+  };
+  function workshop(key, yr){
+    var base=SEASONS[key], w=WORKSHOPS[key+"|"+yr]||{};
+    return {name:base.name, title:w.title||base.title, texts:w.texts||base.texts,
+            when:w.when||(base.name+" "+yr+" · dates to come")};
+  }
+  // Rolling entry: "start" is the default year-begins date (the zero week before the first workshop).
   var DOORWAYS = {
-    summer2026: {label:"Summer 2026", start:"2026-07-08", due:"2026-07-01", order:["summer","fall","winter","spring"]},
-    fall2026:   {label:"Fall 2026",   start:"2026-09-16", due:"2026-09-09", order:["fall","winter","spring","summer"]},
-    winter2027: {label:"Winter 2027", start:"2027-01-20", due:"2027-01-13", order:["winter","spring","summer","fall"]}
+    summer2026: {label:"Summer 2026", start:"2026-07-08", order:["summer","fall","winter","spring"]},
+    fall2026:   {label:"Fall 2026",   start:"2026-09-16", order:["fall","winter","spring","summer"]},
+    winter2027: {label:"Winter 2027", start:"2027-01-20", order:["winter","spring","summer","fall"]},
+    spring2027: {label:"Spring 2027", start:"2027-03-24", order:["spring","summer","fall","winter"]}
   };
-  var DATES = {
-    "summer|2026":"July 8 – August 19, 2026 · Wed 10am & 6pm MT",
-    "fall|2026":"September 16 – October 28, 2026 · Wed 9:30am & 6pm MT",
-    "winter|2027":"January 20 – March 3, 2027 · Wed 6–7:30pm MT",
-    "spring|2027":"April 14 – May 26, 2027 · Wed 6–7:30pm MT"
-  };
+  var SEASON_MONTH = {winter:0, spring:2, summer:6, fall:8};
+  // The four workshops for this fellow, each with the calendar year it falls in.
+  function workshopPlan(){
+    var dw=DOORWAYS[S.identity.entrySeason]||DOORWAYS.winter2027;
+    var st=parseDate(S.identity.startDate)||parseDate(dw.start);
+    var baseYear=st?st.getFullYear():2027;
+    var first=SEASON_MONTH[dw.order[0]];
+    return dw.order.map(function(key,i){
+      var yr = (i>0 && SEASON_MONTH[key]<=first) ? baseYear+1 : baseYear;
+      return workshop(key, yr);
+    });
+  }
   var PHASES = [
     {key:"kindle",  name:"Kindle",            months:"Months 1–3",   note:"Contract witnessed · entry workshop · daily practice established"},
     {key:"ground",  name:"Ground",            months:"Months 4–6",   note:"First prototype exists · mid-year contract revision"},
@@ -414,7 +442,7 @@
     {k:"commencement", t:"Commencement conversation held", s:"A closing third-generation dialogue. Not an examination."}
   ];
   var MILES = [
-    {k:"contractWitnessed", t:"Co-creative contract witnessed at zero week", s:"Where the year formally begins.", opt:false},
+    {k:"contractWitnessed", t:"Co-creative contract witnessed", s:"Where the year formally begins — in any month, then celebrated with the circle at the next zero week.", opt:false},
     {k:"discord",           t:"Welcomed into Discord + calendar",           s:"Zero-week onboarding.", opt:false},
     {k:"altar",             t:"Altar-building session",                    s:"Where it lands.", opt:true},
     {k:"coFacilitation",    t:"Co-facilitated a community session",        s:"$100 honorarium per public session. Counts toward ELF-C supervised hours.", opt:true},
@@ -430,7 +458,7 @@
   function blank(){
     return {
       v:1, savedAt:null,
-      identity:{name:"", email:"", entrySeason:"fall2026", startDate:DOORWAYS.fall2026.start, practiceTarget:5},
+      identity:{name:"", email:"", entrySeason:"winter2027", startDate:DOORWAYS.winter2027.start, practiceTarget:5},
       contract:{project:"", practice:""},
       workshops:[false,false,false,false],
       workshopDates:["","","",""],
@@ -540,25 +568,13 @@
 
   /* ---------- rendering ---------- */
   function renderWorkshops(){
-    var dw=DOORWAYS[S.identity.entrySeason]||DOORWAYS.fall2026;
-    var st=parseDate(S.identity.startDate)||parseDate(dw.start);
-    var baseYear=st?st.getFullYear():2026;
-    var order=dw.order;
     var html="";
-    order.forEach(function(key,i){
-      // year advances when the season wraps past December relative to entry
-      var yr=baseYear;
-      var startMonth={summer:6,fall:8,winter:0,spring:3}[order[0]];
-      var thisMonth={summer:6,fall:8,winter:0,spring:3}[key];
-      if(thisMonth < startMonth) yr=baseYear+1;
-      if(i>0 && yr===baseYear && thisMonth<=startMonth) yr=baseYear+1;
-      var s=SEASONS[key];
-      var when=DATES[key+"|"+yr] || (s.name+" "+yr+" · dates announced at your zero week");
+    workshopPlan().forEach(function(w,i){
       html+='<div class="check'+(S.workshops[i]?" is-done":"")+'">'+
         '<input type="checkbox" id="ws'+i+'" data-ws="'+i+'"'+(S.workshops[i]?" checked":"")+'>'+
-        '<label for="ws'+i+'"><span class="ttl">'+esc(s.title)+'</span>'+
-        '<span class="sub">'+esc(when)+(i===0?' &nbsp;·&nbsp; <em>your entry workshop</em>':'')+'</span>'+
-        '<span class="sub" style="opacity:.8">'+esc(s.texts)+'</span></label></div>';
+        '<label for="ws'+i+'"><span class="ttl">'+esc(w.title)+'</span>'+
+        '<span class="sub">'+esc(w.when)+(i===0?' &nbsp;·&nbsp; <em>your first workshop</em>':'')+'</span>'+
+        '<span class="sub" style="opacity:.8">'+esc(w.texts)+'</span></label></div>';
     });
     $("workshopList").innerHTML=html;
     Array.prototype.forEach.call($("workshopList").querySelectorAll("input[data-ws]"),function(cb){
@@ -712,14 +728,14 @@
 
   function toMarkdown(){
     var a=r1(),b=r2(),c=r3(),d=r4(),e=r5();
-    var dw=DOORWAYS[S.identity.entrySeason]||DOORWAYS.fall2026;
+    var dw=DOORWAYS[S.identity.entrySeason]||DOORWAYS.winter2027;
     var L=[];
     L.push("# perMA FELLOW RECORD — "+(S.identity.name||"Unnamed fellow"));
     L.push("*The Personal Master of Arts · Wisdom Workshop · exported "+new Date().toLocaleDateString()+"*");
     L.push("");
     L.push("## Identity & Contract");
     L.push("- **Fellow:** "+(S.identity.name||"—")+(S.identity.email?" · "+S.identity.email:""));
-    L.push("- **Entry season:** "+dw.label+" · year begins "+fmt(S.identity.startDate));
+    L.push("- **First workshop:** "+dw.label+" · year begins "+fmt(S.identity.startDate));
     L.push("- **Month of year:** "+(!hasBegun()? "not yet begun"
             : monthOfYear()>12? "13+ (extension window)" : monthOfYear()+" of 12")
           +" · **Phase:** "+(hasBegun()? PHASES[phaseIndex()].name : "pre-entry"));
@@ -738,8 +754,7 @@
     L.push("| **Overall** | **"+Math.round(overall()*100)+"%** |");
     L.push("");
     L.push("## Workshops");
-    var order=dw.order;
-    order.forEach(function(k,i){ L.push("- ["+(S.workshops[i]?"x":" ")+"] "+SEASONS[k].title); });
+    workshopPlan().forEach(function(w,i){ L.push("- ["+(S.workshops[i]?"x":" ")+"] "+w.title+" ("+w.when+")"); });
     L.push("");
     L.push("## Practice stream");
     if(!S.practiceStream.length) L.push("*No weeks logged.*");
