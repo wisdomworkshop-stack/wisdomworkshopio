@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="/favicon.png">
+<title>Week 3 · Emergent Learning for Wisdom · Good Life Facilitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F5EEE1; --paper:#FBF7EE; --ink:#2B2420; --soft:#5E534B; --line:#E0D3BD;
+  --terra:#B5553A; --terra-deep:#8A3D27; --terra-wash:#F3DDD2; --sage:#6F7A5E; --sage-wash:#E4E8D9; --gold:#B98A3A;
+  --serif:"Cormorant Garamond", Georgia, serif; --sans:"DM Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.22;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .28  0 0 0 0 .2  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+a{color:var(--terra-deep);text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:40;background:rgba(245,238,225,.93);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;padding-top:11px;padding-bottom:11px;white-space:nowrap;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase}
+nav a{text-decoration:none;color:var(--soft);font-weight:500}
+nav a:hover{color:var(--terra)}
+header{padding:76px 0 46px;text-align:center}
+.eyebrow{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);font-weight:600}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(44px,8vw,72px);line-height:1.02;margin:16px 0 14px;letter-spacing:-.01em}
+h1 em{color:var(--terra);font-weight:400}
+.sub{font-family:var(--serif);font-style:italic;font-size:23px;color:var(--soft);max-width:560px;margin:0 auto}
+.meta{margin-top:26px;font-size:14px;color:var(--soft)}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:500;font-size:38px;line-height:1.12;margin:6px 0 16px}
+h3{font-family:var(--serif);font-weight:600;font-size:25px;margin:30px 0 8px;line-height:1.2}
+h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0 0 6px;font-weight:600}
+p{margin:0 0 16px}
+.lede{font-family:var(--serif);font-size:23px;line-height:1.45}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:16px 0}
+.card h3{margin-top:0}
+.pull{font-family:var(--serif);font-style:italic;font-size:27px;line-height:1.35;color:var(--terra-deep);border-left:3px solid var(--terra);padding:4px 0 4px 20px;margin:26px 0}
+.pull small{display:block;font-family:var(--sans);font-style:normal;font-size:13px;color:var(--soft);margin-top:8px}
+.paths{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.paths .card{margin:0}
+.time{font-family:var(--serif);font-size:30px;color:var(--terra);line-height:1}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:13px 0;border-bottom:1px dashed var(--line)}
+ul.clean li:last-child{border-bottom:0}
+.ch{font-family:var(--serif);font-size:21px;font-weight:600}
+.pg{font-size:12.5px;color:var(--soft);letter-spacing:.05em;margin-left:6px}
+.three{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+.three .card{margin:0;border-top:3px solid var(--terra)}
+.tag{display:inline-block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:3px 9px;border-radius:99px;background:var(--terra-wash);color:var(--terra-deep)}
+.tag.sage{background:var(--sage-wash);color:#4c5640}
+button{font-family:var(--sans);font-size:15px;cursor:pointer}
+.btn{background:var(--terra);color:#fff;border:0;border-radius:99px;padding:11px 22px;font-weight:600}
+.btn:hover{background:var(--terra-deep)}
+.btn.ghost{background:transparent;color:var(--terra-deep);border:1.5px solid var(--terra)}
+.btn.ghost:hover{background:var(--terra-wash)}
+.btn:disabled{opacity:.5;cursor:default}
+.said{font-family:var(--serif);font-size:26px;line-height:1.35;margin:10px 0 18px}
+.ctx{font-size:14.5px;color:var(--soft)}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:13px 16px;margin:9px 0;line-height:1.5;color:var(--ink)}
+.opt:hover:not(:disabled){border-color:var(--terra)}
+.opt.picked{border-color:var(--terra);background:var(--terra-wash)}
+.opt .lab{display:none;margin-top:7px;font-size:13.5px;color:var(--soft)}
+.revealed .opt .lab{display:block}
+.revealed .opt.und{border-color:var(--sage);background:var(--sage-wash)}
+.revealed .opt.picked.und{box-shadow:0 0 0 2px var(--sage)}
+.progress{font-size:13px;color:var(--soft);letter-spacing:.08em;text-transform:uppercase}
+.bars{margin:14px 0}
+.bar{display:grid;grid-template-columns:118px 1fr 26px;gap:10px;align-items:center;font-size:14.5px;margin:7px 0}
+.bar i{display:block;height:11px;border-radius:99px;background:var(--terra);min-width:2px}
+.bar.und i{background:var(--sage)}
+.track{background:#EBDFCB;border-radius:99px}
+textarea{width:100%;font-family:var(--sans);font-size:16px;line-height:1.55;border:1.5px solid var(--line);border-radius:12px;padding:13px 15px;background:#fff;color:var(--ink);resize:vertical;min-height:88px}
+textarea:focus,button:focus-visible,select:focus{outline:2px solid var(--terra);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.chip{background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:7px 15px;color:var(--ink)}
+.chip.on{background:var(--terra);border-color:var(--terra);color:#fff}
+.turn{margin:14px 0;padding:14px 16px;border-radius:12px}
+.turn.me{background:#fff;border:1px solid var(--line)}
+.turn.them{background:var(--terra-wash)}
+.turn.them p{font-family:var(--serif);font-size:22px;line-height:1.4;margin:0}
+.turn .who{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-weight:600;margin-bottom:4px}
+.note{font-size:14.5px;color:var(--soft);border-left:2px solid var(--sage);padding-left:12px;margin:8px 0 0 4px}
+.meter{display:inline-flex;gap:4px;vertical-align:middle;margin-left:6px}
+.meter b{width:9px;height:9px;border-radius:50%;background:#E1D2BC;display:block}
+.meter b.f{background:var(--sage)}
+.q{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed var(--line)}
+.q:last-child{border:0}
+.q button{flex:none;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);background:#fff;color:var(--line);font-size:17px;line-height:1}
+.q button.on{background:var(--terra);border-color:var(--terra);color:#fff}
+ol.field{counter-reset:f;list-style:none;padding:0;margin:0}
+ol.field li{counter-increment:f;position:relative;padding:16px 0 16px 58px;border-bottom:1px dashed var(--line)}
+ol.field li::before{content:counter(f);position:absolute;left:0;top:10px;font-family:var(--serif);font-size:44px;color:var(--terra);line-height:1}
+ol.field strong{font-family:var(--serif);font-size:22px;font-weight:600;display:block}
+.hide{display:none!important}
+.small{font-size:14px;color:var(--soft)}
+footer{padding:44px 0 70px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+footer .motto{font-family:var(--serif);font-size:22px;letter-spacing:.16em;color:var(--terra);text-align:center;margin-top:30px}
+@media(max-width:520px){body{font-size:16px}h2{font-size:32px}.said{font-size:22px}.bar{grid-template-columns:96px 1fr 22px}}
+</style>
+</head>
+<body>
+
+
+<header><div class="wrap">
+  <div class="eyebrow">Good Life Facilitation · Week 3 · Life</div>
+  <h1>Learning that <em>emerges</em></h1>
+  <p class="sub">A companion to Marilyn M. Taylor's <span style="font-style:normal">Emergent Learning for Wisdom</span>: four phases, fourteen practices, and how to lead ourselves through them.</p>
+  <p class="meta">This week's question: <strong>How do we build the garden wall, serve good snacks, and gather good people to cultivate emergent learning for wisdom?</strong></p>
+</div></header>
+
+<section id="why"><div class="wrap">
+  <h4>Start here</h4>
+  <h2>Why Taylor, after Rogers and Lao Tzu</h2>
+  <p class="lede">Rogers and Lao Tzu gave us our commitments: who we are before we choose a method. Taylor asks what happens next. When we gather people well, how does learning actually happen?</p>
+  <p>Her answer is that the learning that matters most in our times can't be planned in advance. It arises from the conditions of a particular group, the way a murmuration of starlings arises from birds following a few simple rules. Taylor spent forty years studying this kind of learning, and she maps it as a spiral of four phases: disorientation, exploration, transformation, equilibrium, and around again. The book reads less like an argument than like a resource guide. Read it the way you'd walk a garden: wander, notice, and come back to what you love.</p>
+  <div class="pull">"At one and the same time half-sure and whole-hearted."<small>Gordon Allport, quoted by Taylor for the exploration phase.</small></div>
+</div></section>
+
+<section id="read"><div class="wrap">
+  <h4>Expanded readings</h4>
+  <h2>Three ways through the book</h2>
+  <p>Chapter 5, "Leading Ourselves," is the heart of it for facilitators. If you'd like your own copy, SpringerLink sells a print edition for about $18.</p>
+  <div class="paths">
+    <div class="card"><div class="time">30 min</div><h3>The map</h3><p class="small">Sean's map of the fourteen practices, below. Then the self-assessment, <a href="/emergent-learning-cycle">Where are you in the spiral?</a> Find your phase before you read about it.</p></div>
+    <div class="card"><div class="time">90 min</div><h3>Leading ourselves</h3><p class="small">Chapter 5 in full. Read slowly, and mark the one practice that names something you already do and the one that names something you avoid.</p></div>
+    <div class="card"><div class="time">The week</div><h3>Follow a thread</h3><p class="small">Choose one practice and follow it into Taylor's sources. Mindfulness leads to Langer, self-esteem to Branden, complementarity to Kolb and Jung. Use the book the way she meant it, as a doorway into a library.</p></div>
+  </div>
+
+  <h3>If you want more</h3>
+  <div class="card"><ul class="clean">
+    <li><span class="ch">Ellen J. Langer, <cite>The Power of Mindful Learning</cite> (1997)</span><br>Mindfulness as openness to novelty and alertness to distinction, not only quiet sitting. Taylor draws on Langer's five mindful states.</li>
+    <li><span class="ch">Nathaniel Branden, <cite>The Six Pillars of Self-Esteem</cite> (1994)</span><br>Living consciously, self-acceptance, self-responsibility, self-assertiveness, living purposefully, and personal integrity.</li>
+    <li><span class="ch">David A. Kolb, <cite>Experiential Learning</cite> (1984)</span><br>The learning cycle behind "fostering complementarity": concrete experience and abstract conceptualization, active experimentation and reflective observation.</li>
+  </ul></div>
+</div></section>
+
+<section id="ideas"><div class="wrap">
+  <h4>Key ideas</h4>
+  <h2>Three words in a title, and a spiral</h2>
+  <p>A philosopher's first move is to define her terms. Taylor's title gives us three, and each one opens up.</p>
+  <div class="three">
+    <div class="card"><span class="tag">Emergent</span><h3>Arising from conditions</h3><p class="small">Something new comes from <em>these</em> people in <em>this</em> room, and it couldn't have come from anywhere else. No starling leads the murmuration. In a circle, it's the tangent that turns out to be the lesson.</p></div>
+    <div class="card"><span class="tag">Learning</span><h3>Becoming someone else</h3><p class="small">Knowing the parts of a bicycle is not knowing how to ride one. Real learning changes who you are, not only what you can recite. "I learned a lot" means "I'm different now."</p></div>
+    <div class="card"><span class="tag">Wisdom</span><h3>Knowledge in action</h3><p class="small">Moving skillfully through the world. One of Taylor's definitions is a broadening and deepening of experience: the wise walker in the woods simply notices more.</p></div>
+    <div class="card"><span class="tag sage">The spiral</span><h3>Four phases, four turns</h3><p class="small">Disorientation → <em>reframing</em> → exploration → <em>reflecting</em> → transformation → <em>naming</em> → equilibrium → <em>disconfirmation</em> → disorientation again, a turn higher.</p></div>
+  </div>
+  <p style="margin-top:22px">Easy to miss: naming is followed by disconfirmation. The moment we name what we've learned is the moment life starts testing it. And the practices are interrelated: strengthening one, wherever you begin, strengthens the others.</p>
+
+  <h3>Sean's map of the fourteen practices</h3>
+  <p class="small">Taylor gathers fourteen practices for leading ourselves through the spiral. Each fits a phase. Here they are, with the sources she leans on.</p>
+  <div class="card" style="border-top:3px solid #B5553A">
+    <span class="tag">Phase 1 · Disorientation · the red zone</span>
+    <ol class="field" style="margin-top:8px">
+      <li><strong>Mindfulness</strong><span class="small">An emergent learning process in itself, useful in every phase. Ellen Langer names five mindful states: openness to novelty, alertness to distinction, sensitivity to context, awareness of multiple perspectives, and orientation in the present.</span></li>
+      <li><strong>Fostering complementarity</strong><span class="small">Lean toward your opposite. Jung's thinking and feeling, sensation and intuition; Kolb's concrete experience and abstract conceptualization, active experimentation and reflective observation. If you tend to think it through, go do something concrete.</span></li>
+      <li><strong>Nurturing self-esteem and self-compassion</strong><span class="small">Branden's six pillars, and Shelley Carson and Ellen Langer's mindful techniques for self-acceptance: think of yourself as a work in progress, add humor, keep a catalog of moments of joy, start a mindfulness journal.</span></li>
+      <li><strong>Emotional intelligence</strong><span class="small">Treating our emotional arisings as significant and informative. John Mayer (the psychologist, not the musician) and colleagues define it as perceiving, understanding, and managing emotions in ourselves and others.</span></li>
+      <li><strong>Social choreography</strong><span class="small">Putting ourselves in contact with significant others who spur our growth.</span></li>
+    </ol>
+  </div>
+  <div class="card" style="border-top:3px solid #6F7A5E">
+    <span class="tag sage">Phase 2 · Exploration · the green zone</span>
+    <ol class="field" start="6" style="margin-top:8px;counter-reset:f 5">
+      <li><strong>Right-brain thinking</strong><span class="small">Metaphor, intuition, and the generative use of concepts.</span></li>
+      <li><strong>Collaborative inquiry</strong><span class="small">Thinking with others: the group dynamics of discovering together.</span></li>
+    </ol>
+  </div>
+  <div class="card" style="border-top:3px solid #7A5A86">
+    <span class="tag" style="background:#EDE3F0;color:#5B3F67">Phase 3 · Transformation · the purple zone</span>
+    <ol class="field" style="margin-top:8px;counter-reset:f 7">
+      <li><strong>Reflection</strong><span class="small">Where integration happens.</span></li>
+      <li><strong>Courage</strong><span class="small">Acting on what we're beginning to see.</span></li>
+      <li><strong>Presence</strong><span class="small">Mindful attention with intention, including Maslow's peak experiences.</span></li>
+      <li><strong>Wisdom</strong><span class="small">The integration of the aspects of our personality and functioning; practical understanding; a quality of being developed.</span></li>
+    </ol>
+  </div>
+  <div class="card" style="border-top:3px solid #4F6F86">
+    <span class="tag" style="background:#E0E8EE;color:#35505F">Phase 4 · Equilibrium · the blue zone</span>
+    <ol class="field" style="margin-top:8px;counter-reset:f 11">
+      <li><strong>Vision with flow</strong><span class="small">Knowing where we're headed, and holding it loosely enough to be surprised.</span></li>
+      <li><strong>Values fluency</strong><span class="small">Knowing what we value, and moving fluently with it.</span></li>
+      <li><strong>Entering the field of action</strong><span class="small">Prototyping and performing, and building a support-and-challenge team: people who will both cheer for us and push us.</span></li>
+    </ol>
+  </div>
+  <div style="margin-top:18px"><a class="btn" style="text-decoration:none;display:inline-block" href="/emergent-learning-cycle">Find yourself in the spiral</a></div>
+</div></section>
+
+<section id="practice"><div class="wrap">
+  <h4>Practice + play away from the screen</h4>
+  <h2>The spiral, in practice</h2>
+  <p>Taylor's learning happens between people, so every practice here needs another person. Choose the one that matches where you are.</p>
+
+  <div class="card">
+    <span class="tag">Emergent · the tangent</span>
+    <h3>Follow the tangent for ten minutes</h3>
+    <p class="small">In a conversation you're part of this week, a meal, a meeting, or a circle you hold, wait for the unplanned thread: the story nobody expected, the question off to the side. Then follow it for ten minutes on purpose. Don't steer back.</p>
+    <p class="small" style="margin-bottom:0"><strong>Afterward:</strong> ask one person what they'll remember from the conversation. Was it the plan, or the tangent?</p>
+    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:18px">
+      <span class="time" id="clock" aria-live="off">10:00</span>
+      <button class="btn" id="tStart" type="button">Start</button>
+      <button class="btn ghost" id="tReset" type="button">Reset</button>
+      <span class="small" id="tMsg"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">Learning · the bicycle</span>
+    <h3>Teach me to ride it</h3>
+    <p class="small" style="margin-bottom:0">Ask someone to teach you a small physical skill they have and you don't: a knot, a chord, a stretch, a card shuffle. Notice the exact moment knowing <em>about</em> it becomes knowing <em>how</em>. Then ask them how they learned it, and listen for the phases.</p>
+  </div>
+
+  <div class="card">
+    <span class="tag">Wisdom · define your terms</span>
+    <h3>What do you mean by that?</h3>
+    <p class="small" style="margin-bottom:0">With a partner, take turns naming one big word that matters to you: love, success, home, freedom. The listener asks only, "What do you mean by that?" Ask it three times, each time about the answer before. Then swap. Afterward, notice what you know about your partner now that you didn't before.</p>
+  </div>
+
+  <div class="card">
+    <span class="tag sage">The field of action · support and challenge</span>
+    <h3>Ask for the push</h3>
+    <p class="small" style="margin-bottom:0">Choose one person to join your support-and-challenge team. Tell them where you are in the spiral, what you're working on, and what kind of push helps you: a question, a deadline, a dare. Ask them to use it once this week. Love first, then the challenge.</p>
+  </div>
+
+  <div class="card">
+    <span class="tag">Afterward · your field notes</span>
+    <h3>Write it down while it is warm</h3>
+    <p class="small">Which practice did you try, and with whom? What surprised you? Where are you in the spiral, and what turn are you waiting for? These notes are raw material for your process letter. They are kept only in this browser on this device.</p>
+    <textarea id="notes" style="min-height:170px" placeholder="I tried…"></textarea>
+    <div style="display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap">
+      <a class="btn" id="toSean" style="text-decoration:none" href="mailto:sean@wisdomworkshop.io">Share with Sean</a>
+      <a class="btn" id="toGroup" style="text-decoration:none" href="mailto:sean@wisdomworkshop.io">Share with the whole group</a>
+      <button class="btn ghost" id="copy" type="button">Copy my field notes</button>
+      <span class="small" id="copied"></span>
+    </div>
+    <p class="small" style="margin-top:12px">Both buttons open an email to Sean at sean@wisdomworkshop.io with your notes filled in. "Share with Sean" is for his eyes only. "Share with the whole group" tells him you are glad for him to pass your notes on to the circle. Nothing is sent until you press send.</p>
+    <textarea id="copyOut" class="hide" readonly style="margin-top:12px;min-height:160px"></textarea>
+  </div>
+</div></section>
+
+<section id="letter"><div class="wrap">
+  <h4>Process letter three</h4>
+  <h2>Where you are in the spiral, and who is walking it with you</h2>
+  <p>A few places to begin. Follow whichever one has heat in it, and leave the rest.</p>
+  <div class="card">
+    <p><strong>Where are you?</strong> Pick one part of your life or work and place it in the spiral. What tells you you're there? (The <a href="/emergent-learning-cycle">self-assessment</a> can help.)</p>
+    <p><strong>What disconfirmed you last?</strong> Tell the story of the moment something you'd named stopped holding.</p>
+    <p><strong>Which practice is yours, and which do you avoid?</strong> What would fostering complementarity ask of you this week?</p>
+    <p style="margin:0"><strong>Who is on your support-and-challenge team?</strong> Who cheers, who pushes, and who does both? Who's missing?</p>
+  </div>
+
+  <h3>To bring to the circle</h3>
+  <p>When you hold a group, which phase is the group in, and which phase are you in? What does a facilitator owe a group in disorientation, and what does she owe it in equilibrium? Then the week's question: how do we build the garden wall, serve good snacks, and gather good people so that learning can emerge?</p>
+</div></section>
+
+<footer><div class="wrap">
+  <p><strong>Sources.</strong> Marilyn M. Taylor, <cite>Emergent Learning for Wisdom</cite> (Palgrave Macmillan, 2011), chapter 5, "Leading Ourselves." Ellen J. Langer, <cite>The Power of Mindful Learning</cite> (Addison-Wesley, 1997). Nathaniel Branden, <cite>The Six Pillars of Self-Esteem</cite> (Bantam, 1994). David A. Kolb, <cite>Experiential Learning</cite> (Prentice Hall, 1984). Summaries of Taylor's practices are paraphrase.</p>
+  <p>Next, on Dec 9: Reinhard Stelter, <cite>A Guide to Third Generation Coaching</cite>. Finals and celebrations Dec 16–18. <a href="https://wisdomworkshop.io/good-life-facilitation">Good Life Facilitation</a> · Wisdom Workshop</p>
+  <div class="motto">KINDNESS IS INTELLIGENCE</div>
+</div></footer>
+
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var store={get:function(k){try{return JSON.parse(localStorage.getItem("glf3_"+k))}catch(e){return null}},set:function(k,v){try{localStorage.setItem("glf3_"+k,JSON.stringify(v))}catch(e){}}};
+var left=600,tick=null;
+function showClock(){var m=Math.floor(left/60),s=left%60;$("clock").textContent=(m<10?"0":"")+m+":"+(s<10?"0":"")+s}
+function stopClock(){if(tick){clearInterval(tick);tick=null}$("tStart").textContent=left<600&&left>0?"Resume":"Start"}
+$("tStart").addEventListener("click",function(){
+  if(tick){stopClock();return}
+  if(left<=0){left=600;showClock()}
+  $("tMsg").textContent="";$("tStart").textContent="Pause";
+  tick=setInterval(function(){left--;showClock();if(left<=0){stopClock();$("tStart").textContent="Start";$("tMsg").textContent="Time. Notice where the tangent took you."}},1000);
+});
+$("tReset").addEventListener("click",function(){stopClock();left=600;showClock();$("tStart").textContent="Start";$("tMsg").textContent=""});
+var notes=$("notes");notes.value=store.get("notes")||"";
+notes.addEventListener("input",function(){store.set("notes",notes.value)});
+function buildNotes(){return "GOOD LIFE FACILITATION · WEEK 3 · FIELD NOTES\n\n"+(notes.value.trim()||"(none yet)")+"\n"}
+function mailLink(subject,lead){
+  var out=buildNotes(),body=lead+"\n\n"+out;
+  if(body.length>1500){
+    try{navigator.clipboard.writeText(out)}catch(e){}
+    body=lead+"\n\n(My notes were too long to fill in automatically. They are copied; I am pasting them below.)\n\n";
+  }
+  return "mailto:sean@wisdomworkshop.io?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+}
+$("toSean").addEventListener("click",function(){this.href=mailLink("Week 3 field notes · for Sean","Hi Sean, here are my field notes from this week’s practice. These are just for you.")});
+$("toGroup").addEventListener("click",function(){this.href=mailLink("Week 3 field notes · to share with the group","Hi Sean, here are my field notes from this week’s practice. You are welcome to share these with the whole group.")});
+$("copy").addEventListener("click",function(){
+  var out=buildNotes();
+  var done=function(){$("copied").textContent="Copied. Paste it wherever you write."};
+  var fallback=function(){var o=$("copyOut");o.value=out;o.classList.remove("hide");o.focus();o.select();$("copied").textContent="Select all and copy from the box below."};
+  try{navigator.clipboard.writeText(out).then(done,fallback)}catch(e){fallback()}
+});
+})();
+</script>
+</body>
+</html>
