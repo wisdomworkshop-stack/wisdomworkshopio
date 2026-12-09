@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="/favicon.png">
+<title>Week 4 · Third-Generation Coaching · Good Life Facilitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F5EEE1; --paper:#FBF7EE; --ink:#2B2420; --soft:#5E534B; --line:#E0D3BD;
+  --terra:#B5553A; --terra-deep:#8A3D27; --terra-wash:#F3DDD2; --sage:#6F7A5E; --sage-wash:#E4E8D9; --gold:#B98A3A;
+  --serif:"Cormorant Garamond", Georgia, serif; --sans:"DM Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.22;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .28  0 0 0 0 .2  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+a{color:var(--terra-deep);text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:40;background:rgba(245,238,225,.93);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;padding-top:11px;padding-bottom:11px;white-space:nowrap;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase}
+nav a{text-decoration:none;color:var(--soft);font-weight:500}
+nav a:hover{color:var(--terra)}
+header{padding:76px 0 46px;text-align:center}
+.eyebrow{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);font-weight:600}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(44px,8vw,72px);line-height:1.02;margin:16px 0 14px;letter-spacing:-.01em}
+h1 em{color:var(--terra);font-weight:400}
+.sub{font-family:var(--serif);font-style:italic;font-size:23px;color:var(--soft);max-width:560px;margin:0 auto}
+.meta{margin-top:26px;font-size:14px;color:var(--soft)}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:500;font-size:38px;line-height:1.12;margin:6px 0 16px}
+h3{font-family:var(--serif);font-weight:600;font-size:25px;margin:30px 0 8px;line-height:1.2}
+h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0 0 6px;font-weight:600}
+p{margin:0 0 16px}
+.lede{font-family:var(--serif);font-size:23px;line-height:1.45}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:16px 0}
+.card h3{margin-top:0}
+.pull{font-family:var(--serif);font-style:italic;font-size:27px;line-height:1.35;color:var(--terra-deep);border-left:3px solid var(--terra);padding:4px 0 4px 20px;margin:26px 0}
+.pull small{display:block;font-family:var(--sans);font-style:normal;font-size:13px;color:var(--soft);margin-top:8px}
+.paths{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.paths .card{margin:0}
+.time{font-family:var(--serif);font-size:30px;color:var(--terra);line-height:1}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:13px 0;border-bottom:1px dashed var(--line)}
+ul.clean li:last-child{border-bottom:0}
+.ch{font-family:var(--serif);font-size:21px;font-weight:600}
+.pg{font-size:12.5px;color:var(--soft);letter-spacing:.05em;margin-left:6px}
+.three{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+.three .card{margin:0;border-top:3px solid var(--terra)}
+.tag{display:inline-block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:3px 9px;border-radius:99px;background:var(--terra-wash);color:var(--terra-deep)}
+.tag.sage{background:var(--sage-wash);color:#4c5640}
+button{font-family:var(--sans);font-size:15px;cursor:pointer}
+.btn{background:var(--terra);color:#fff;border:0;border-radius:99px;padding:11px 22px;font-weight:600}
+.btn:hover{background:var(--terra-deep)}
+.btn.ghost{background:transparent;color:var(--terra-deep);border:1.5px solid var(--terra)}
+.btn.ghost:hover{background:var(--terra-wash)}
+.btn:disabled{opacity:.5;cursor:default}
+.said{font-family:var(--serif);font-size:26px;line-height:1.35;margin:10px 0 18px}
+.ctx{font-size:14.5px;color:var(--soft)}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:13px 16px;margin:9px 0;line-height:1.5;color:var(--ink)}
+.opt:hover:not(:disabled){border-color:var(--terra)}
+.opt.picked{border-color:var(--terra);background:var(--terra-wash)}
+.opt .lab{display:none;margin-top:7px;font-size:13.5px;color:var(--soft)}
+.revealed .opt .lab{display:block}
+.revealed .opt.und{border-color:var(--sage);background:var(--sage-wash)}
+.revealed .opt.picked.und{box-shadow:0 0 0 2px var(--sage)}
+.progress{font-size:13px;color:var(--soft);letter-spacing:.08em;text-transform:uppercase}
+.bars{margin:14px 0}
+.bar{display:grid;grid-template-columns:118px 1fr 26px;gap:10px;align-items:center;font-size:14.5px;margin:7px 0}
+.bar i{display:block;height:11px;border-radius:99px;background:var(--terra);min-width:2px}
+.bar.und i{background:var(--sage)}
+.track{background:#EBDFCB;border-radius:99px}
+textarea{width:100%;font-family:var(--sans);font-size:16px;line-height:1.55;border:1.5px solid var(--line);border-radius:12px;padding:13px 15px;background:#fff;color:var(--ink);resize:vertical;min-height:88px}
+textarea:focus,button:focus-visible,select:focus{outline:2px solid var(--terra);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.chip{background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:7px 15px;color:var(--ink)}
+.chip.on{background:var(--terra);border-color:var(--terra);color:#fff}
+.turn{margin:14px 0;padding:14px 16px;border-radius:12px}
+.turn.me{background:#fff;border:1px solid var(--line)}
+.turn.them{background:var(--terra-wash)}
+.turn.them p{font-family:var(--serif);font-size:22px;line-height:1.4;margin:0}
+.turn .who{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-weight:600;margin-bottom:4px}
+.note{font-size:14.5px;color:var(--soft);border-left:2px solid var(--sage);padding-left:12px;margin:8px 0 0 4px}
+.meter{display:inline-flex;gap:4px;vertical-align:middle;margin-left:6px}
+.meter b{width:9px;height:9px;border-radius:50%;background:#E1D2BC;display:block}
+.meter b.f{background:var(--sage)}
+.q{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed var(--line)}
+.q:last-child{border:0}
+.q button{flex:none;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);background:#fff;color:var(--line);font-size:17px;line-height:1}
+.q button.on{background:var(--terra);border-color:var(--terra);color:#fff}
+ol.field{counter-reset:f;list-style:none;padding:0;margin:0}
+ol.field li{counter-increment:f;position:relative;padding:16px 0 16px 58px;border-bottom:1px dashed var(--line)}
+ol.field li::before{content:counter(f);position:absolute;left:0;top:10px;font-family:var(--serif);font-size:44px;color:var(--terra);line-height:1}
+ol.field strong{font-family:var(--serif);font-size:22px;font-weight:600;display:block}
+.hide{display:none!important}
+.small{font-size:14px;color:var(--soft)}
+footer{padding:44px 0 70px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+footer .motto{font-family:var(--serif);font-size:22px;letter-spacing:.16em;color:var(--terra);text-align:center;margin-top:30px}
+@media(max-width:520px){body{font-size:16px}h2{font-size:32px}.said{font-size:22px}.bar{grid-template-columns:96px 1fr 22px}}
+</style>
+</head>
+<body>
+
+
+<header><div class="wrap">
+  <div class="eyebrow">Good Life Facilitation · Week 4 · Others</div>
+  <h1>Storyteller to <em>storyteller</em></h1>
+  <p class="sub">A companion to Reinhard Stelter's <span style="font-style:normal">A Guide to Third Generation Coaching</span>: symmetry, resonance, and making meaning together.</p>
+  <p class="meta">This week's question: <strong>Who are the people you want to learn with? What is third-generation coaching, and why does it matter now?</strong></p>
+</div></header>
+
+<section id="why"><div class="wrap">
+  <h4>Start here</h4>
+  <h2>Why Stelter, after Rogers, Lao Tzu, and Taylor</h2>
+  <p class="lede">Rogers gave us the attitudes. Lao Tzu gave us the leader who steps back. Taylor showed us how learning emerges in a group. Stelter asks what happens when the facilitator stops standing outside all of it.</p>
+  <p>Reinhard Stelter, a coaching psychologist at the University of Copenhagen, names three generations of coaching. The first asks, "What's your goal?" The second asks, "What does your preferred future look like?" The third asks, "What matters to you here, and what story are you living?" In the third, the coach steps out of the expert's chair and joins the dialogue as a fellow human, someone who can also be changed by the conversation. Stelter doesn't promise permanent equality, only moments of symmetry: two storytellers, each listening for the other's values, making meaning together.</p>
+  <p>His reason is a reading of our times rather than a technique. In a world this complex, nobody holds a monopoly on knowledge, and answers handed down from authority fit fewer and fewer lives. What people need is a space to reflect with someone who will listen, resonate, and offer their own reflections back.</p>
+  <div class="pull">"What if the gap is where everything happens?"<small>From our Wednesday morning circle, Dec 9.</small></div>
+</div></section>
+
+<section id="read"><div class="wrap">
+  <h4>Expanded readings</h4>
+  <h2>Three ways through Stelter</h2>
+  <p>Begin with the 2014 article: it's short and covers the whole framework. The book goes deeper into the theory and gives fuller case examples.</p>
+  <div class="paths">
+    <div class="card"><div class="time">30 min</div><h3>The manifesto</h3><p class="small">Stelter's article <a href="https://www.researchgate.net/publication/263916941">"Third generation coaching: Reconstructing dialogues through collaborative practice and a focus on values"</a> (2014). Read for the four preconditions of collaborative dialogue and the witnessing questions.</p></div>
+    <div class="card"><div class="time">90 min</div><h3>The fellow human</h3><p class="small">The opening chapters of <cite>A Guide to Third Generation Coaching</cite>, on why coaching has to change and what changes when the coach becomes a "fellow human companion."</p></div>
+    <div class="card"><div class="time">The week</div><h3>Practice it</h3><p class="small">Host one third-generation coaching conversation (below). Then read Stelter's chapter on practice and see which of his moves you already made without knowing it.</p></div>
+  </div>
+
+  <h3>If you want more</h3>
+  <div class="card"><ul class="clean">
+    <li><span class="ch">Michael White, <cite>Maps of Narrative Practice</cite> (2007)</span><br>The source of externalizing conversations, re-authoring, and outsider witnessing, which Stelter brings into coaching.</li>
+    <li><span class="ch">Harlene Anderson &amp; Diane Gehart, eds., <cite>Collaborative Therapy</cite> (2007)</span><br>The collaborative stance: both people as dialogue partners, generating meaning and knowledge together.</li>
+    <li><span class="ch">John Shotter, "Understanding Process from Within: An Argument for 'Withness'-Thinking" (2006)</span><br>Thinking <em>with</em> someone rather than <em>about</em> them. Stelter's key word for attunement.</li>
+    <li><span class="ch">Victor Turner, <cite>The Ritual Process</cite> (1969)</span><br>Liminality and communitas: why the bonds formed between equals, outside ordinary roles, can be so strong.</li>
+  </ul></div>
+</div></section>
+
+<section id="ideas"><div class="wrap">
+  <h4>Key ideas</h4>
+  <h2>Three generations, and five moves</h2>
+  <div class="three">
+    <div class="card"><span class="tag">First generation</span><h3>The problem-solver</h3><p class="small">"What's your goal, and what's in the way?" The coach is the expert. Think GROW, NLP, performance coaching.</p></div>
+    <div class="card"><span class="tag">Second generation</span><h3>The guide</h3><p class="small">"Imagine it's solved. What's different?" The coach assumes you already hold the answer. Think solution-focused coaching and appreciative inquiry.</p></div>
+    <div class="card"><span class="tag">Third generation</span><h3>The fellow human</h3><p class="small">"What matters to you here, and who taught you that?" Coach and coachee reflect together on values, meaning, and identity, and both can be changed.</p></div>
+    <div class="card"><span class="tag sage">Symmetry</span><h3>In moments, not always</h3><p class="small">Someone still holds the container. Stelter's hope is for <em>moments</em> of symmetry, when two people meet as storytellers rather than as expert and client.</p></div>
+  </div>
+
+  <h3>Five moves of a third-generation conversation</h3>
+  <p class="small">A description of what tends to happen in a good dialogue, not a script to run.</p>
+  <div class="card">
+    <ol class="field">
+      <li><strong>Approach with symmetry</strong><span class="small">Come as a fellow human. Be willing to share your own reflection, and to be changed by theirs.</span></li>
+      <li><strong>Attune</strong><span class="small">Listen, notice what their story stirs in you, and offer it back: "What I'm hearing is… and it's touching something in me."</span></li>
+      <li><strong>Resonate</strong><span class="small">Stelter, following John Shotter, calls it withness-thinking: sensing the other person's position from inside your own life, the way a tuning fork answers a note.</span></li>
+      <li><strong>Make meaning together</strong><span class="small">Connect what someone did with what they value. Ask where the value comes from: "Who taught you that this matters? What would they say now?"</span></li>
+      <li><strong>Articulate an aha, accomplishment, or action</strong><span class="small">Sometimes it's a next step. Sometimes it's an insight. Sometimes "I just wanted to spend time with you" is the whole and honest outcome.</span></li>
+    </ol>
+  </div>
+
+  <h3>The witnessing questions</h3>
+  <p class="small">From narrative practice, adapted by Stelter for groups. After someone shares, others reflect, one at a time, without advising or judging.</p>
+  <div class="card" style="border-top:3px solid #6F7A5E">
+    <ol class="field">
+      <li><strong>What stood out for you?</strong><span class="small">What phrase or image caught your attention?</span></li>
+      <li><strong>What does it tell you about them?</strong><span class="small">What do you sense about their values, hopes, and convictions?</span></li>
+      <li><strong>What does it touch in your own life?</strong><span class="small">Where do you recognize yourself?</span></li>
+      <li><strong>Where has the story taken you?</strong><span class="small">How are you different for having heard it?</span></li>
+    </ol>
+  </div>
+</div></section>
+
+<section id="practice"><div class="wrap">
+  <h4>Listening Lab · practice away from the screen</h4>
+  <h2>Coaching as fellow humans</h2>
+  <p>Third-generation coaching happens between people, so every practice here needs someone else. Someone from the circle is easiest, but anyone you trust will do.</p>
+
+  <div class="card">
+    <span class="tag">The main practice · before Dec 16</span>
+    <h3>Host one third-generation conversation</h3>
+    <p class="small">One-on-one or in a small group, 30 to 60 minutes. Begin by saying what each of you wants from it: a goal to be accountable to, a question to think through, or simply time together. All three count. Then move through the five moves loosely. Share your own reflection at least once, and say out loud that you're open to being changed by the conversation.</p>
+    <p class="small" style="margin-bottom:0"><strong>Afterward:</strong> notice one striking moment, a turn in the conversation where something shifted. What happened in your body when it did?</p>
+  </div>
+
+  <div class="card">
+    <span class="tag">Three generations · one question</span>
+    <h3>Ask it three ways</h3>
+    <p class="small" style="margin-bottom:0">Take a small dilemma, your own or a friend's. Ask the first-generation question ("What's your goal?"), then the second ("Imagine it's solved. What's different?"), then the third ("What does this matter to you, and who taught you that?"). Notice which question opens the most, and which one you reach for by habit.</p>
+  </div>
+
+  <div class="card">
+    <span class="tag sage">Witnessing · a sounding board</span>
+    <h3>Witness someone</h3>
+    <p class="small" style="margin-bottom:0">Next time someone tells you something that matters to them, resist the urge to advise. Answer the four witnessing questions instead, out loud and briefly. Then ask what landed.</p>
+  </div>
+
+  <div class="card">
+    <span class="tag">Narrative · the problem is the problem</span>
+    <h3>Give the problem a name</h3>
+    <p class="small" style="margin-bottom:0">With a partner, take something that's been weighing on one of you and give it a name, as if it were a character: "the Fog," "the Rush," "the Critic." Ask what it wants, when it shows up, and when it loses its grip. Notice how it feels to talk about the problem as something separate from the person.</p>
+  </div>
+
+  <div class="card">
+    <span class="tag">Afterward · your field notes</span>
+    <h3>Write it down while it is warm</h3>
+    <p class="small">Who did you coach with, and what did each of you want from it? What was the striking moment? What did the other person show you about yourself? These notes are raw material for your process letter. They are kept only in this browser on this device.</p>
+    <textarea id="notes" style="min-height:170px" placeholder="I sat down with…"></textarea>
+    <div style="display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap">
+      <a class="btn" id="toSean" style="text-decoration:none" href="mailto:sean@wisdomworkshop.io">Share with Sean</a>
+      <a class="btn" id="toGroup" style="text-decoration:none" href="mailto:sean@wisdomworkshop.io">Share with the whole group</a>
+      <button class="btn ghost" id="copy" type="button">Copy my field notes</button>
+      <span class="small" id="copied"></span>
+    </div>
+    <p class="small" style="margin-top:12px">Both buttons open an email to Sean at sean@wisdomworkshop.io with your notes filled in. "Share with Sean" is for his eyes only. "Share with the whole group" tells him you are glad for him to pass your notes on to the circle. Nothing is sent until you press send.</p>
+    <textarea id="copyOut" class="hide" readonly style="margin-top:12px;min-height:160px"></textarea>
+  </div>
+</div></section>
+
+<section id="letter"><div class="wrap">
+  <h4>Process letter four</h4>
+  <h2>Who you learn with, and how you meet them</h2>
+  <p>A few places to begin. Follow whichever one has heat in it, and leave the rest.</p>
+  <div class="card">
+    <p><strong>Who has coached you well?</strong> They may never have had the title: a teacher, a boss, a friend. What did they do that the others didn't?</p>
+    <p><strong>Helping or being of service?</strong> When you set out to help someone, what are you hoping to feel? What would change if you came to be of service instead?</p>
+    <p><strong>Where is your gap?</strong> Name a gap you're living in right now. Who would you want beside you in it, as a witness rather than a fixer?</p>
+    <p style="margin:0"><strong>Who are the people you want to learn with?</strong> Name them. What would it take to meet them as a fellow human, storyteller to storyteller?</p>
+  </div>
+
+  <h3>To bring to the circle, and to finals</h3>
+  <p>Can a facilitator who designs the session and holds the container ever be fully symmetrical? If not, what does honest asymmetry look like? Then bring the witnessing questions to finals week. When someone presents their practice, be the sounding board: what stood out, what it says about them, what it touches in you, and where it took you.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <p><strong>Sources.</strong> Reinhard Stelter, <cite>A Guide to Third Generation Coaching: Narrative-Collaborative Theory and Practice</cite> (Springer, 2014); "Third generation coaching: Reconstructing dialogues through collaborative practice and a focus on values," <cite>International Coaching Psychology Review</cite> 9, no. 1 (2014); and "Third-Generation Coaching: Theory, Research and Practice," chapter 12 in <cite>Third Wave Cognitive Behavioural Coaching</cite> (Pavilion, 2022). Michael White, <cite>Maps of Narrative Practice</cite> (Norton, 2007). Victor Turner, <cite>The Ritual Process</cite> (Aldine, 1969). Summaries of Stelter's ideas are paraphrase.</p>
+  <p>Next, on Dec 16: Irvin Yalom and Molyn Leszcz on the therapeutic factors of groups. Finals and celebrations Dec 16–20. <a href="https://wisdomworkshop.io/good-life-facilitation">Good Life Facilitation</a> · Wisdom Workshop</p>
+  <div class="motto">KINDNESS IS INTELLIGENCE</div>
+</div></footer>
+
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var store={get:function(k){try{return JSON.parse(localStorage.getItem("glf4_"+k))}catch(e){return null}},set:function(k,v){try{localStorage.setItem("glf4_"+k,JSON.stringify(v))}catch(e){}}};
+var notes=$("notes");notes.value=store.get("notes")||"";
+notes.addEventListener("input",function(){store.set("notes",notes.value)});
+function buildNotes(){return "GOOD LIFE FACILITATION · WEEK 4 · FIELD NOTES\n\n"+(notes.value.trim()||"(none yet)")+"\n"}
+function mailLink(subject,lead){
+  var out=buildNotes(),body=lead+"\n\n"+out;
+  if(body.length>1500){
+    try{navigator.clipboard.writeText(out)}catch(e){}
+    body=lead+"\n\n(My notes were too long to fill in automatically. They are copied; I am pasting them below.)\n\n";
+  }
+  return "mailto:sean@wisdomworkshop.io?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+}
+$("toSean").addEventListener("click",function(){this.href=mailLink("Week 4 field notes · for Sean","Hi Sean, here are my field notes from this week’s practice. These are just for you.")});
+$("toGroup").addEventListener("click",function(){this.href=mailLink("Week 4 field notes · to share with the group","Hi Sean, here are my field notes from this week’s practice. You are welcome to share these with the whole group.")});
+$("copy").addEventListener("click",function(){
+  var out=buildNotes();
+  var done=function(){$("copied").textContent="Copied. Paste it wherever you write."};
+  var fallback=function(){var o=$("copyOut");o.value=out;o.classList.remove("hide");o.focus();o.select();$("copied").textContent="Select all and copy from the box below."};
+  try{navigator.clipboard.writeText(out).then(done,fallback)}catch(e){fallback()}
+});
+})();
+</script>
+</body>
+</html>
