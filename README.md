@@ -14,11 +14,13 @@ The Wisdom Workshop website. Plain HTML, no build step. Netlify deploys the `mai
 | `good-life-facilitation-week-1.html` | /good-life-facilitation-week-1 | Public sample of the Week 1 guide (Carl Rogers): three conditions, reading path, listening mirror, invitation |
 | `good-life-facilitation-week-2.html` | /good-life-facilitation-week-2 | Public sample of the Week 2 guide (Heider, *The Tao of Leadership*): the three treasures, reading path, solo practices, invitation |
 | `good-life-facilitation-week-3.html` | /good-life-facilitation-week-3 | Public sample of the Week 3 guide (Taylor, *Emergent Learning for Wisdom*): the spiral, reading path, solo practices, invitation |
+| `good-life-facilitation-week-4.html` | /good-life-facilitation-week-4 | Public sample of the Week 4 guide (Stelter, third-generation coaching): three generations of coaching, reading path, solo practices, invitation |
 | `emergent-learning-cycle.html` | /emergent-learning-cycle | "Where are you in the spiral?": a stand-alone self-assessment of the four phases of emergent learning, with practices and a reflection. Public. Linked from both Week 3 guide pages. |
 | `helpful-listener.html` | /helpful-listener | The Listening Lab: a stand-alone quiz, "What kind of helpful listener are you?" Public. Linked from both Week 1 guide pages. |
 | `circle/week-1-rogers.html` | /circle/week-1-rogers | Full Week 1 guide for participants and paid subscribers. Unlisted: not linked from any page, and `_headers` tells search engines not to index anything under /circle/. Anyone with the link can open it. |
 | `circle/week-2-tao.html` | /circle/week-2-tao | Full Week 2 guide for participants and paid subscribers. Unlisted, like Week 1: not linked from any page, noindex. |
 | `circle/week-3-emergent-learning.html` | /circle/week-3-emergent-learning | Full Week 3 guide for participants and paid subscribers, including Sean's map of the fourteen practices. Unlisted, like Weeks 1 and 2: not linked from any page, noindex. |
+| `circle/week-4-third-generation-coaching.html` | /circle/week-4-third-generation-coaching | Full Week 4 guide for participants and paid subscribers: the five moves, witnessing questions, the Listening Lab (host a third-generation conversation), and process letter four. Unlisted, like Weeks 1–3: not linked from any page, noindex. |
 | `good-life-facilitation-syllabus.html` | /good-life-facilitation-syllabus | Forwards to /good-life-facilitation#syllabus so old links keep working |
 | `world-philosophy.html` | /world-philosophy | World Philosophy Workshop (Fall 2026, complete) |
 | `world-philosophy-apply.html` | /world-philosophy-apply | World Philosophy application |
