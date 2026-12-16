@@ -21,6 +21,7 @@ The Wisdom Workshop website. Plain HTML, no build step. Netlify deploys the `mai
 | `circle/week-2-tao.html` | /circle/week-2-tao | Full Week 2 guide for participants and paid subscribers. Unlisted, like Week 1: not linked from any page, noindex. |
 | `circle/week-3-emergent-learning.html` | /circle/week-3-emergent-learning | Full Week 3 guide for participants and paid subscribers, including Sean's map of the fourteen practices. Unlisted, like Weeks 1 and 2: not linked from any page, noindex. |
 | `circle/week-4-third-generation-coaching.html` | /circle/week-4-third-generation-coaching | Full Week 4 guide for participants and paid subscribers: the five moves, witnessing questions, the Listening Lab (host a third-generation conversation), and process letter four. Unlisted, like Weeks 1–3: not linked from any page, noindex. |
+| `circle/week-5-yalom.html` | /circle/week-5-yalom | Full Week 5 guide for participants and paid subscribers: Yalom's eleven therapeutic factors (jump link `#factors`), key ideas, practices, and process letter five. Unlisted, like Weeks 1–4: not linked from any page, noindex. |
 | `good-life-facilitation-syllabus.html` | /good-life-facilitation-syllabus | Forwards to /good-life-facilitation#syllabus so old links keep working |
 | `world-philosophy.html` | /world-philosophy | World Philosophy Workshop (Fall 2026, complete) |
 | `world-philosophy-apply.html` | /world-philosophy-apply | World Philosophy application |
