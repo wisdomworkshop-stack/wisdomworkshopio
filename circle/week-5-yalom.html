@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/png" href="/favicon.png">
-<title>Week 5 · Yalom and the Healing Factors of Groups · Good Life Facilitation</title>
+<title>Week 5 · The Twelfth Chair · Good Life Facilitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -102,6 +102,32 @@ ol.field strong{font-family:var(--serif);font-size:22px;font-weight:600;display:
 footer{padding:44px 0 70px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 footer .motto{font-family:var(--serif);font-size:22px;letter-spacing:.16em;color:var(--terra);text-align:center;margin-top:30px}
 @media(max-width:520px){body{font-size:16px}h2{font-size:32px}.said{font-size:22px}.bar{grid-template-columns:96px 1fr 22px}}
+
+/* Week 5: a circle of twelve chairs */
+header{padding:58px 0 34px}
+.ring{position:relative;width:min(100%,620px);aspect-ratio:1;margin:8px auto 18px}
+.seat{position:absolute;width:21%;min-height:62px;transform:translate(-50%,-50%);background:#fff;border:1.5px solid var(--line);border-radius:18px 18px 8px 8px;padding:7px 5px;color:var(--ink);line-height:1.15;font-size:13.5px}
+.seat b{display:block;font-family:var(--serif);font-size:21px;font-weight:600;color:var(--terra-deep)}
+.seat:hover{border-color:var(--terra)}
+.seat.warm{background:var(--terra-wash);border-color:#d9a48f}
+.seat.on{background:var(--terra-deep);border-color:var(--terra-deep);color:#fff}
+.seat.on b{color:#fff}
+.seat.open{border-style:dashed;border-color:var(--sage)}
+.hub{position:absolute;left:50%;top:50%;width:46%;transform:translate(-50%,-50%);text-align:center}
+.hub .n{font-family:var(--serif);font-size:25px;line-height:1.12;font-weight:600}
+.hub .d{font-size:14px;line-height:1.4;color:var(--soft);margin:6px 0 0}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+label{display:block;font-weight:600;margin:0 0 6px}
+input[type=text]{width:100%;font:16px var(--sans);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff;color:var(--ink)}
+input:focus{outline:2px solid var(--terra);outline-offset:2px}
+.placed{list-style:none;padding:0;margin:18px 0 0}
+.placed li{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;padding:12px 0;border-top:1px dashed var(--line)}
+.placed p{margin:0;font-family:var(--serif);font-size:21px;line-height:1.3;overflow-wrap:anywhere}
+.placed .small{display:block}
+.rm{background:none;border:0;color:var(--terra-deep);text-decoration:underline;font-size:14px;padding:4px}
+.fieldq{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--terra-deep)}
+@media(max-width:600px){.seat{width:15.5%;min-height:46px;padding:5px 2px}.seat span{display:none}.hub{width:60%}.hub .n{font-size:21px}.hub .d{font-size:13px;line-height:1.35}}
+@media print{.ring,.row,button,body::before{display:none!important}}
 </style>
 </head>
 <body>
@@ -109,37 +135,97 @@ footer .motto{font-family:var(--serif);font-size:22px;letter-spacing:.16em;color
 
 <header><div class="wrap">
   <div class="eyebrow">Good Life Facilitation · Week 5 · World</div>
-  <h1>What helps in a <em>group</em>?</h1>
-  <p class="sub">A companion to Irvin Yalom and Molyn Leszcz's <span style="font-style:normal">The Theory and Practice of Group Psychotherapy</span>: process, presence, and the ways we heal one another.</p>
+  <h1>The twelfth <em>chair</em></h1>
+  <p class="sub">Irvin Yalom named eleven ways people help one another in a group. We've left one chair open for what we found ourselves.</p>
   <p class="meta">This week's question: <strong>What are the healing factors in any group? How do we culture healing environments that reach beyond the group itself?</strong></p>
-  <p class="meta"><a href="#factors">Go to the eleven factors</a></p>
 </div></header>
 
-<section id="why"><div class="wrap">
-  <h4>Start here</h4>
-  <h2>Why Yalom, to close</h2>
-  <p class="lede">Rogers gave us the attitudes, Lao Tzu the leader who steps back, Taylor the way learning emerges, Stelter the fellow human. Yalom asks what, in all of that, actually helped.</p>
-  <p>Irvin Yalom is a psychiatrist who spent a career watching groups closely and asking their members what mattered. His answer was rarely the leader's cleverest remark. It was belonging, being useful, hearing "me too," and learning how we land with other people. He wrote about therapy groups, with trained clinicians. We borrow his attention, not the treatment: we go gently, with consent, and we know when someone needs a different kind of help.</p>
+<section id="remember"><div class="wrap">
+  <h4>First, before any theory</h4>
+  <h2>Remember one moment</h2>
+  <p class="lede">Think of one moment from these weeks that was of service to you. What happened, and who was there?</p>
+  <textarea id="moment" aria-label="One moment that was of service to you" placeholder="It was when…"></textarea>
+  <p class="small" style="margin-top:10px">If the person is in the room, tell it to them. Then ask what it's like to hear.</p>
 </div></section>
 
-<section id="read"><div class="wrap">
-  <h4>Expanded readings</h4>
-  <h2>Three ways through Yalom</h2>
-  <div class="paths">
-    <div class="card"><div class="time">30 min</div><h3>The factors</h3><p class="small">The <a href="#factors">eleven factors</a> on this page, then the opening chapter of <cite>The Theory and Practice of Group Psychotherapy</cite>, where Yalom and Leszcz introduce them.</p></div>
-    <div class="card"><div class="time">90 min</div><h3>The here-and-now</h3><p class="small">The chapter on working in the here-and-now. Read for its two halves: having the experience, and looking back at it together.</p></div>
-    <div class="card"><div class="time">The week</div><h3>One hour</h3><p class="small"><cite>Hour of the Heart</cite>, written with his son Benjamin. Late in life, with his memory failing, Yalom meets people for a single hour and puts the here-and-now to work.</p></div>
+<section id="circle"><div class="wrap">
+  <h4>Then, find its chair</h4>
+  <h2>Where does your moment sit?</h2>
+  <p>Give the moment a few words and tap every chair it belongs to. The person who tells the story chooses first; the rest of us can add what we heard. Do it alone, or fill the circle together.</p>
+  <label for="name">A moment, in a few words</label>
+  <input type="text" id="name" maxlength="140" autocomplete="off" placeholder="The morning we…">
+  <div class="ring" role="group" aria-label="Twelve chairs">
+      <button type="button" class="seat" data-i="0" aria-pressed="false" aria-label="Hope" style="left:50.0%;top:8.0%"><b>1</b><span>Hope</span></button>
+      <button type="button" class="seat" data-i="1" aria-pressed="false" aria-label="Universality" style="left:70.5%;top:13.6%"><b>2</b><span>Universality</span></button>
+      <button type="button" class="seat" data-i="2" aria-pressed="false" aria-label="Information" style="left:85.5%;top:29.0%"><b>3</b><span>Information</span></button>
+      <button type="button" class="seat" data-i="3" aria-pressed="false" aria-label="Altruism" style="left:91.0%;top:50.0%"><b>4</b><span>Altruism</span></button>
+      <button type="button" class="seat" data-i="4" aria-pressed="false" aria-label="Family patterns, rewritten" style="left:85.5%;top:71.0%"><b>5</b><span>Family patterns, rewritten</span></button>
+      <button type="button" class="seat" data-i="5" aria-pressed="false" aria-label="Social skills" style="left:70.5%;top:86.4%"><b>6</b><span>Social skills</span></button>
+      <button type="button" class="seat" data-i="6" aria-pressed="false" aria-label="Imitation" style="left:50.0%;top:92.0%"><b>7</b><span>Imitation</span></button>
+      <button type="button" class="seat" data-i="7" aria-pressed="false" aria-label="Interpersonal learning" style="left:29.5%;top:86.4%"><b>8</b><span>Interpersonal learning</span></button>
+      <button type="button" class="seat" data-i="8" aria-pressed="false" aria-label="Cohesiveness" style="left:14.5%;top:71.0%"><b>9</b><span>Cohesiveness</span></button>
+      <button type="button" class="seat" data-i="9" aria-pressed="false" aria-label="Catharsis" style="left:9.0%;top:50.0%"><b>10</b><span>Catharsis</span></button>
+      <button type="button" class="seat" data-i="10" aria-pressed="false" aria-label="Existential factors" style="left:14.5%;top:29.0%"><b>11</b><span>Existential factors</span></button>
+      <button type="button" class="seat open" data-i="11" aria-pressed="false" aria-label="The open chair" style="left:29.5%;top:13.6%"><b>12</b><span>The open chair</span></button>
+    <div class="hub" aria-live="polite"><div class="n" id="hubN">Tap a chair</div><p class="d" id="hubD">Each one is a way that groups help.</p></div>
   </div>
-  <h3>If you want more</h3>
+  <div id="openBox" class="hide"><label for="openName">Name the twelfth chair</label><input type="text" id="openName" maxlength="60" autocomplete="off" placeholder="What helped that Yalom didn't name?"></div>
+  <div class="row"><button class="btn" id="place" type="button" disabled>Place this moment</button><span class="small" id="status" role="status">Choose at least one chair.</span></div>
+  <ul class="placed" id="placed"></ul>
+  <p class="small" style="margin-top:14px">What you enter stays in this browser on this device. Other people with this link don't see it.</p>
+</div></section>
+
+<section id="factors"><div class="wrap">
+  <h4>The full list</h4>
+  <h2>Eleven factors, and one more</h2>
+  <div class="card"><ol class="field">
+      <li><strong>Instillation of hope</strong><span class="small">Seeing others grow, and trusting the group itself, helps us believe change is possible.</span><br><span class="fieldq">Who here made something feel possible for you?</span></li>
+      <li><strong>Universality</strong><span class="small">The relief of finding we aren't alone in what we feel, fear, or struggle with.</span><br><span class="fieldq">When did you think, “Oh, you too?”</span></li>
+      <li><strong>Imparting information</strong><span class="small">Useful teaching, guidance, or suggestions, from the facilitator or from one another.</span><br><span class="fieldq">Which idea or practice have you already used?</span></li>
+      <li><strong>Altruism</strong><span class="small">We are helped by helping. Being of use reminds us we have something to give.</span><br><span class="fieldq">When did you feel that you mattered to someone here?</span></li>
+      <li><strong>Corrective recapitulation of the primary family group</strong><span class="small">Groups can stir up old family roles and patterns. Here, the story can go differently.</span><br><span class="fieldq">What old role did you get to set down?</span></li>
+      <li><strong>Development of socializing techniques</strong><span class="small">Practicing the skills of being with people: listening, pausing, asking, responding.</span><br><span class="fieldq">What are you doing differently in conversation?</span></li>
+      <li><strong>Imitative behavior</strong><span class="small">We try on ways of being that we admire in others, and keep what fits.</span><br><span class="fieldq">What have you borrowed from someone in this circle?</span></li>
+      <li><strong>Interpersonal learning</strong><span class="small">Through honest feedback and new risks, we discover how we affect others and how we might relate anew.</span><br><span class="fieldq">What did you learn about how you come across?</span></li>
+      <li><strong>Group cohesiveness</strong><span class="small">Belonging: being known, accepted, and valued by the group, and valuing it in return. It supports all the others.</span><br><span class="fieldq">When did this become “us”?</span></li>
+      <li><strong>Catharsis</strong><span class="small">Expressing real feeling and having it received. The release matters most when we also make meaning of it.</span><br><span class="fieldq">What did you finally say out loud?</span></li>
+      <li><strong>Existential factors</strong><span class="small">Facing life's givens together: mortality, freedom, aloneness, the search for meaning. Our lives remain ours to live, in good company.</span><br><span class="fieldq">What feels more bearable, or more yours to choose?</span></li>
+      <li><strong>What would you add?</strong><span class="small">The twelfth chair is ours, not Yalom's. What helped here that isn't on his list?</span><br><span class="fieldq">Give it a name.</span></li>
+  </ol></div>
+</div></section>
+
+<section id="lookback"><div class="wrap">
+  <h4>The second beat</h4>
+  <h2>Now look at the whole circle</h2>
+  <p>For Yalom, a group learns in two beats: it lives a moment, then turns around and asks what happened. This is the turning around.</p>
   <div class="card"><ul class="clean">
-    <li><span class="ch">Irvin Yalom, <cite>The Gift of Therapy</cite></span><br>Short chapters of advice to a new generation of therapists. A good first Yalom for anyone who sits with people.</li>
-    <li><span class="ch">Irvin Yalom, <cite>The Schopenhauer Cure</cite></span><br>Group dynamics as a novel.</li>
-    <li><span class="ch"><a href="https://www.psychotherapy.net/interview/leszcz-group-therapy">An interview with Molyn Leszcz</a></span><br>Yalom's co-author on the core principles of group work.</li>
+    <li><span class="ch">Which chairs are full?</span><br>What kind of group were we?</li>
+    <li><span class="ch">Which are empty?</span><br>Is that a gap, or a choice we made?</li>
+    <li><span class="ch">What did we put in the twelfth?</span><br>What do we know now that the list doesn't?</li>
   </ul></div>
+  <label for="notes" style="margin-top:22px">What I see when I look back</label>
+  <textarea id="notes" style="min-height:130px"></textarea>
+</div></section>
+
+<section id="carry"><div class="wrap">
+  <h4>Beyond the circle</h4>
+  <h2>Set out a chair for someone</h2>
+  <p>Pick one factor and one group you belong to: a family, a class, a team, a band. How will you make room for it there?</p>
+  <label for="carryText">One chair, one group, one small thing I'll do</label>
+  <textarea id="carryText"></textarea>
+    <div class="row">
+      <a class="btn" id="toSean" style="text-decoration:none" href="mailto:sean@wisdomworkshop.io">Share with Sean</a>
+      <a class="btn" id="toGroup" style="text-decoration:none" href="mailto:sean@wisdomworkshop.io">Share with the whole group</a>
+      <button class="btn ghost" id="copy" type="button">Copy my pages</button>
+      <span class="small" id="copied"></span>
+    </div>
+    <p class="small" style="margin-top:12px">Your pages include everything you entered above, so check them for other people's stories before you share. Both buttons open an email to Sean at sean@wisdomworkshop.io with your notes filled in. "Share with Sean" is for his eyes only. "Share with the whole group" tells him you are glad for him to pass your notes on to the circle. Nothing is sent until you press send.</p>
+    <textarea id="copyOut" class="hide" readonly style="margin-top:12px;min-height:160px"></textarea>
+  </div>
 </div></section>
 
 <section id="ideas"><div class="wrap">
-  <h4>Key ideas</h4>
+  <h4>Going deeper · key ideas</h4>
   <h2>Four things to watch for in any room</h2>
   <div class="three">
     <div class="card"><span class="tag">Cohesion</span><h3>The relationship is the medicine</h3><p class="small">Belonging is the soil the other factors grow in. It isn't niceness: a cohesive group can bear conflict, because people trust they'll still belong afterward.</p></div>
@@ -148,28 +234,6 @@ footer .motto{font-family:var(--serif);font-size:22px;letter-spacing:.16em;color
     <div class="card"><span class="tag sage">Process</span><h3>Beneath the content</h3><p class="small">Content is what we say. Process is what the saying reveals about how we are with each other: why this, why now, and who went quiet?</p></div>
   </div>
   <p class="note" style="margin-top:20px"><strong>Easy to miss:</strong> the second beat. An intense moment fades unless someone helps the group make meaning of it.</p>
-</div></section>
-
-<section id="factors"><div class="wrap">
-  <h4>The eleven therapeutic factors</h4>
-  <h2>What was of service to you?</h2>
-  <p>Before you read the list, remember one moment from these weeks that was of service to you. What happened, and who was there? Then find your moment below. The factors overlap, and one moment can hold several.</p>
-  <div class="card">
-    <ol class="field">
-      <li><strong>Instillation of hope</strong><span class="small">Seeing others grow, and trusting the group itself, helps us believe change is possible.</span><br><em style="font-family:var(--serif);font-size:20px;color:var(--terra-deep)">Who here made something feel possible for you?</em></li>
-      <li><strong>Universality</strong><span class="small">The relief of finding we aren't alone in what we feel, fear, or struggle with.</span><br><em style="font-family:var(--serif);font-size:20px;color:var(--terra-deep)">When did you think, “Oh, you too?”</em></li>
-      <li><strong>Imparting information</strong><span class="small">Useful teaching, guidance, or suggestions, from the facilitator or from one another.</span><br><em style="font-family:var(--serif);font-size:20px;color:var(--terra-deep)">Which idea or practice have you already used?</em></li>
-      <li><strong>Altruism</strong><span class="small">We are helped by helping. Being of use reminds us we have something to give.</span><br><em style="font-family:var(--serif);font-size:20px;color:var(--terra-deep)">When did you feel that you mattered to someone here?</em></li>
-      <li><strong>Corrective recapitulation of the primary family group</strong><span class="small">Groups can stir up old family roles and patterns. Here, the story can go differently.</span><br><em style="font-family:var(--serif);font-size:20px;color:var(--terra-deep)">What old role did you get to set down?</em></li>
-      <li><strong>Development of socializing techniques</strong><span class="small">Practicing the skills of being with people: listening, pausing, asking, responding.</span><br><em style="font-family:var(--serif);font-size:20px;color:var(--terra-deep)">What are you doing differently in conversation?</em></li>
-      <li><strong>Imitative behavior</strong><span class="small">We try on ways of being that we admire in others, and keep what fits.</span><br><em style="font-family:var(--serif);font-size:20px;color:var(--terra-deep)">What have you borrowed from someone in this circle?</em></li>
-      <li><strong>Interpersonal learning</strong><span class="small">Through honest feedback and new risks, we discover how we affect others and how we might relate anew.</span><br><em style="font-family:var(--serif);font-size:20px;color:var(--terra-deep)">What did you learn about how you come across?</em></li>
-      <li><strong>Group cohesiveness</strong><span class="small">Belonging: being known, accepted, and valued by the group, and valuing it in return. It supports all the others.</span><br><em style="font-family:var(--serif);font-size:20px;color:var(--terra-deep)">When did this become “us”?</em></li>
-      <li><strong>Catharsis</strong><span class="small">Expressing real feeling and having it received. The release matters most when we also make meaning of it.</span><br><em style="font-family:var(--serif);font-size:20px;color:var(--terra-deep)">What did you finally say out loud?</em></li>
-      <li><strong>Existential factors</strong><span class="small">Facing life's givens together: mortality, freedom, aloneness, the search for meaning. Our lives remain ours to live, in good company.</span><br><em style="font-family:var(--serif);font-size:20px;color:var(--terra-deep)">What feels more bearable, or more yours to choose?</em></li>
-      <li><strong>What would you add?</strong><span class="small">The twelfth space is ours, not Yalom's. What helped here that isn't on his list?</span><br><em style="font-family:var(--serif);font-size:20px;color:var(--terra-deep)">Give it a name.</em></li>
-    </ol>
-  </div>
 </div></section>
 
 <section id="practice"><div class="wrap">
@@ -201,20 +265,22 @@ footer .motto{font-family:var(--serif);font-size:22px;letter-spacing:.16em;color
     <p class="small" style="margin-bottom:0">In your next gathering, listen for who speaks after whom, who goes quiet, and when the energy turns. Offer one gentle observation, as a question. Afterward, compare notes with someone who was there.</p>
   </div>
 
-  <div class="card">
-    <span class="tag">Afterward · your field notes</span>
-    <h3>Write it down while it is warm</h3>
-    <p class="small">What moment was of service to you, and which factors were in it? Whom did you tell? What would you put in the twelfth space? These notes are kept only in this browser on this device.</p>
-    <textarea id="notes" style="min-height:170px" placeholder="The moment I keep coming back to…"></textarea>
-    <div style="display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap">
-      <a class="btn" id="toSean" style="text-decoration:none" href="mailto:sean@wisdomworkshop.io">Share with Sean</a>
-      <a class="btn" id="toGroup" style="text-decoration:none" href="mailto:sean@wisdomworkshop.io">Share with the whole group</a>
-      <button class="btn ghost" id="copy" type="button">Copy my field notes</button>
-      <span class="small" id="copied"></span>
-    </div>
-    <p class="small" style="margin-top:12px">Both buttons open an email to Sean at sean@wisdomworkshop.io with your notes filled in. "Share with Sean" is for his eyes only. "Share with the whole group" tells him you are glad for him to pass your notes on to the circle. Nothing is sent until you press send.</p>
-    <textarea id="copyOut" class="hide" readonly style="margin-top:12px;min-height:160px"></textarea>
+</div></section>
+
+<section id="read"><div class="wrap">
+  <h4>Expanded readings</h4>
+  <h2>Three ways through Yalom</h2>
+  <div class="paths">
+    <div class="card"><div class="time">30 min</div><h3>The factors</h3><p class="small">The <a href="#factors">eleven factors</a> on this page, then the opening chapter of <cite>The Theory and Practice of Group Psychotherapy</cite>, where Yalom and Leszcz introduce them.</p></div>
+    <div class="card"><div class="time">90 min</div><h3>The here-and-now</h3><p class="small">The chapter on working in the here-and-now. Read for its two halves: having the experience, and looking back at it together.</p></div>
+    <div class="card"><div class="time">The week</div><h3>One hour</h3><p class="small"><cite>Hour of the Heart</cite>, written with his son Benjamin. Late in life, with his memory failing, Yalom meets people for a single hour and puts the here-and-now to work.</p></div>
   </div>
+  <h3>If you want more</h3>
+  <div class="card"><ul class="clean">
+    <li><span class="ch">Irvin Yalom, <cite>The Gift of Therapy</cite></span><br>Short chapters of advice to a new generation of therapists. A good first Yalom for anyone who sits with people.</li>
+    <li><span class="ch">Irvin Yalom, <cite>The Schopenhauer Cure</cite></span><br>Group dynamics as a novel.</li>
+    <li><span class="ch"><a href="https://www.psychotherapy.net/interview/leszcz-group-therapy">An interview with Molyn Leszcz</a></span><br>Yalom's co-author on the core principles of group work.</li>
+  </ul></div>
 </div></section>
 
 <section id="letter"><div class="wrap">
@@ -232,7 +298,7 @@ footer .motto{font-family:var(--serif);font-size:22px;letter-spacing:.16em;color
 </div></section>
 
 <footer><div class="wrap">
-  <p><strong>Sources.</strong> Irvin D. Yalom and Molyn Leszcz, <cite>The Theory and Practice of Group Psychotherapy</cite>, 6th ed. (Basic Books, 2020). Irvin D. Yalom and Benjamin Yalom, <cite>Hour of the Heart: Connecting in the Here and Now</cite> (2024). Yalom, <cite>The Gift of Therapy</cite> and <cite>The Schopenhauer Cure</cite>. The factor names are Yalom's; the descriptions are paraphrase, and the questions and the twelfth space are additions for this circle.</p>
+  <p><strong>Sources.</strong> Irvin D. Yalom and Molyn Leszcz, <cite>The Theory and Practice of Group Psychotherapy</cite>, 6th ed. (Basic Books, 2020). Irvin D. Yalom and Benjamin Yalom, <cite>Hour of the Heart: Connecting in the Here and Now</cite> (2024). Yalom, <cite>The Gift of Therapy</cite> and <cite>The Schopenhauer Cure</cite>. The factor names are Yalom's; the descriptions are paraphrase, and the questions and the twelfth chair are additions for this circle.</p>
   <p>Next: finals and celebrations. <a href="https://wisdomworkshop.io/good-life-facilitation">Good Life Facilitation</a> · Wisdom Workshop</p>
   <div class="motto">KINDNESS IS INTELLIGENCE</div>
 </div></footer>
@@ -240,11 +306,51 @@ footer .motto{font-family:var(--serif);font-size:22px;letter-spacing:.16em;color
 <script>
 (function(){
 "use strict";
+var FACTORS=[["Instillation of hope", "Seeing others grow, and trusting the group itself, helps us believe change is possible."], ["Universality", "The relief of finding we aren't alone in what we feel, fear, or struggle with."], ["Imparting information", "Useful teaching, guidance, or suggestions, from the facilitator or from one another."], ["Altruism", "We are helped by helping. Being of use reminds us we have something to give."], ["Corrective recapitulation of the primary family group", "Groups can stir up old family roles and patterns. Here, the story can go differently."], ["Development of socializing techniques", "Practicing the skills of being with people: listening, pausing, asking, responding."], ["Imitative behavior", "We try on ways of being that we admire in others, and keep what fits."], ["Interpersonal learning", "Through honest feedback and new risks, we discover how we affect others and how we might relate anew."], ["Group cohesiveness", "Belonging: being known, accepted, and valued by the group, and valuing it in return. It supports all the others."], ["Catharsis", "Expressing real feeling and having it received. The release matters most when we also make meaning of it."], ["Existential factors", "Facing life's givens together: mortality, freedom, aloneness, the search for meaning. Our lives remain ours to live, in good company."], ["What would you add?", "The twelfth chair is ours, not Yalom's. What helped here that isn't on his list?"]];
 var $=function(id){return document.getElementById(id)};
 var store={get:function(k){try{return JSON.parse(localStorage.getItem("glf5_"+k))}catch(e){return null}},set:function(k,v){try{localStorage.setItem("glf5_"+k,JSON.stringify(v))}catch(e){}}};
-var notes=$("notes");notes.value=store.get("notes")||"";
-notes.addEventListener("input",function(){store.set("notes",notes.value)});
-function buildNotes(){return "GOOD LIFE FACILITATION · WEEK 5 · FIELD NOTES\n\n"+(notes.value.trim()||"(none yet)")+"\n"}
+var moments=store.get("moments")||[],picked=[];
+var seats=[].slice.call(document.querySelectorAll(".seat"));
+["moment","name","openName","notes","carryText"].forEach(function(id){
+  $(id).value=store.get(id)||"";
+  $(id).addEventListener("input",function(){store.set(id,$(id).value);if(id==="openName")draw()});
+});
+function label(i){return i===11?($("openName").value.trim()||"The open chair"):FACTORS[i][0]}
+function draw(){
+  seats.forEach(function(b,i){
+    var n=moments.filter(function(m){return m.seats.indexOf(i)>-1}).length,on=picked.indexOf(i)>-1;
+    b.classList.toggle("on",on);b.classList.toggle("warm",n>0);b.setAttribute("aria-pressed",on);
+    b.setAttribute("aria-label",label(i)+(n?", "+n+(n===1?" moment":" moments"):""));
+    b.querySelector("b").textContent=n?"●".repeat(Math.min(n,3))+(n>3?" "+n:""):i+1;
+  });
+  $("openBox").classList.toggle("hide",picked.indexOf(11)<0&&!moments.some(function(m){return m.seats.indexOf(11)>-1}));
+  $("place").disabled=!picked.length;
+  var ul=$("placed");ul.textContent="";
+  moments.forEach(function(m,k){
+    var li=document.createElement("li"),d=document.createElement("div"),p=document.createElement("p"),sm=document.createElement("span"),x=document.createElement("button");
+    p.textContent=m.text;sm.className="small";sm.textContent=m.seats.map(label).join(" · ");
+    x.className="rm";x.type="button";x.textContent="Remove";x.setAttribute("aria-label","Remove "+m.text);
+    x.addEventListener("click",function(){moments.splice(k,1);store.set("moments",moments);draw()});
+    d.appendChild(p);d.appendChild(sm);li.appendChild(d);li.appendChild(x);ul.appendChild(li);
+  });
+}
+seats.forEach(function(b,i){b.addEventListener("click",function(){
+  var k=picked.indexOf(i);if(k>-1)picked.splice(k,1);else picked.push(i);
+  $("hubN").textContent=label(i);$("hubD").textContent=FACTORS[i][1];
+  $("status").textContent=picked.length?picked.length+(picked.length===1?" chair chosen.":" chairs chosen."):"Choose at least one chair.";
+  draw();
+})});
+$("place").addEventListener("click",function(){
+  moments.push({text:$("name").value.trim()||"A moment",seats:picked.slice().sort(function(a,b){return a-b})});
+  store.set("moments",moments);picked=[];$("name").value="";store.set("name","");
+  $("status").textContent="Placed. Add another?";draw();
+});
+function buildNotes(){
+  var o="GOOD LIFE FACILITATION · WEEK 5 · THE TWELFTH CHAIR\n\n",v=function(id){return $(id).value.trim()||"(none yet)"};
+  o+="A moment that was of service to me:\n"+v("moment")+"\n\nThe circle:\n";
+  o+=moments.length?moments.map(function(m){return "- "+m.text+" ("+m.seats.map(label).join(", ")+")"}).join("\n"):"(none yet)";
+  return o+"\n\nLooking back:\n"+v("notes")+"\n\nOne chair I will set out:\n"+v("carryText")+"\n";
+}
 function mailLink(subject,lead){
   var out=buildNotes(),body=lead+"\n\n"+out;
   if(body.length>1500){
@@ -253,14 +359,15 @@ function mailLink(subject,lead){
   }
   return "mailto:sean@wisdomworkshop.io?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
 }
-$("toSean").addEventListener("click",function(){this.href=mailLink("Week 5 field notes · for Sean","Hi Sean, here are my field notes from this week’s practice. These are just for you.")});
-$("toGroup").addEventListener("click",function(){this.href=mailLink("Week 5 field notes · to share with the group","Hi Sean, here are my field notes from this week’s practice. You are welcome to share these with the whole group.")});
+$("toSean").addEventListener("click",function(){this.href=mailLink("Week 5 pages · for Sean","Hi Sean, here are my pages from this week’s practice. These are just for you.")});
+$("toGroup").addEventListener("click",function(){this.href=mailLink("Week 5 pages · to share with the group","Hi Sean, here are my pages from this week’s practice. You are welcome to share these with the whole group.")});
 $("copy").addEventListener("click",function(){
   var out=buildNotes();
   var done=function(){$("copied").textContent="Copied. Paste it wherever you write."};
   var fallback=function(){var o=$("copyOut");o.value=out;o.classList.remove("hide");o.focus();o.select();$("copied").textContent="Select all and copy from the box below."};
   try{navigator.clipboard.writeText(out).then(done,fallback)}catch(e){fallback()}
 });
+draw();
 })();
 </script>
 </body>
