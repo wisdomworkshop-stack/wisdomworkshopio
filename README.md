@@ -10,7 +10,9 @@ The Wisdom Workshop website. Plain HTML, no build step. Netlify deploys the `mai
 | `perma.html` | /perma | The Personal Master of Arts |
 | `perma-apply.html` | /perma-apply | perMA application |
 | `perma-tracker.html` | /perma-tracker | perMA requirements and tracker |
-| `good-life-facilitation.html` | /good-life-facilitation | Good Life Facilitation: course page and syllabus in one (Nov 10 – Dec 18, 2026) |
+| `art-of-living-beautifully.html` | /art-of-living-beautifully | The Art of Living Beautifully: course page and syllabus in one (Jan 27 – Mar 10, 2027). The flower drawing carries the week dates too, so change them in both places. |
+| `art-of-living-beautifully.png` | | Preview image shown when the course page is shared |
+| `good-life-facilitation.html` | /good-life-facilitation | Good Life Facilitation: course page and syllabus in one (Nov 10 – Dec 18, 2026, complete) |
 | `good-life-facilitation-week-1.html` | /good-life-facilitation-week-1 | Public sample of the Week 1 guide (Carl Rogers): three conditions, reading path, listening mirror, invitation |
 | `good-life-facilitation-week-2.html` | /good-life-facilitation-week-2 | Public sample of the Week 2 guide (Heider, *The Tao of Leadership*): the three treasures, reading path, solo practices, invitation |
 | `good-life-facilitation-week-3.html` | /good-life-facilitation-week-3 | Public sample of the Week 3 guide (Taylor, *Emergent Learning for Wisdom*): the spiral, reading path, solo practices, invitation |
@@ -33,7 +35,7 @@ Netlify serves `name.html` at `/name`, so link to pages without the `.html`.
 
 ## Naming a new course
 
-One file per course, named for the course: `good-life-arts.html`. Keep the syllabus on the same page (a `#syllabus` section) so there's one place to update. When a course ends, leave its page up (old links keep working) and stop featuring it on the homepage.
+One file per course, named for the course: `art-of-living-beautifully.html`. Keep the syllabus on the same page (a `#syllabus` section) so there's one place to update. When a course ends, leave its page up (old links keep working) and stop featuring it on the homepage.
 
 ## Each new season: homepage checklist
 
