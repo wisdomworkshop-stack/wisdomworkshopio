@@ -210,7 +210,7 @@
         <select id="fSeason">
           <option value="summer2026">Summer 2026 — Writing a Good Life</option>
           <option value="fall2026">Fall 2026 — World Philosophy or Good Life Facilitation</option>
-          <option value="winter2027">Winter 2027 — The Art of Living Beautifully (zero week Jan 20)</option>
+          <option value="winter2027">Spring 2027 — The Art of Living Beautifully (zero week Jan 20)</option>
           <option value="spring2027">Spring 2027 — Good Life Writing (begins Mar 31)</option>
         </select>
       </div>
@@ -373,14 +373,15 @@
   "use strict";
 
   /* ---------- catalog data ---------- */
+  // "winter" is the internal key for the January workshop, shown to people as Spring. Keep it: saved check sheets use it.
   // Generic season defaults, used for any season without a dated entry in WORKSHOPS.
   var SEASONS = {
     summer: {name:"Summer", title:"O-PERMA Positive Psychology Lab",
              texts:"Seligman's PERMA mapped to the Wuxing cycle · culmination studio time"},
     fall:   {name:"Fall",   title:"The fall cycle: Writing a Good Life, World Philosophy, or Good Life Facilitation",
              texts:"Choose one"},
-    winter: {name:"Winter", title:"Good Life Arts: The Art of Living Beautifully",
-             texts:"Wired to Create · The Creative Habit or Keep Going"},
+    winter: {name:"Spring", title:"Good Life Arts: The Art of Living Beautifully",
+             texts:"Wired to Create · The Creative Habit, Keep Going, or The Creative Act"},
     spring: {name:"Spring", title:"Good Life Writing: Presence",
              texts:"Mindful writing as a practice of presence"}
   };
@@ -406,7 +407,7 @@
   var DOORWAYS = {
     summer2026: {label:"Summer 2026", start:"2026-07-08", order:["summer","fall","winter","spring"]},
     fall2026:   {label:"Fall 2026",   start:"2026-09-16", order:["fall","winter","spring","summer"]},
-    winter2027: {label:"Winter 2027", start:"2027-01-20", order:["winter","spring","summer","fall"]},
+    winter2027: {label:"Spring 2027", start:"2027-01-20", order:["winter","spring","summer","fall"]},
     spring2027: {label:"Spring 2027", start:"2027-03-24", order:["spring","summer","fall","winter"]}
   };
   var SEASON_MONTH = {winter:0, spring:2, summer:6, fall:8};
