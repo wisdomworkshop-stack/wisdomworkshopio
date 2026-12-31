@@ -10,7 +10,7 @@ The Wisdom Workshop website. Plain HTML, no build step. Netlify deploys the `mai
 | `perma.html` | /perma | The Personal Master of Arts |
 | `perma-apply.html` | /perma-apply | perMA application |
 | `perma-tracker.html` | /perma-tracker | perMA requirements and tracker |
-| `art-of-living-beautifully.html` | /art-of-living-beautifully | The Art of Living Beautifully: course page and syllabus in one (Jan 27 – Mar 10, 2027). The flower drawing carries the week dates too, so change them in both places. |
+| `art-of-living-beautifully.html` | /art-of-living-beautifully | The Art of Living Beautifully: course page and syllabus in one (Jan 27 – Mar 10, 2027). The creative process section lists the week dates too, so change them in both places. |
 | `art-of-living-beautifully.png` | | Preview image shown when the course page is shared |
 | `good-life-facilitation.html` | /good-life-facilitation | Good Life Facilitation: course page and syllabus in one (Nov 10 – Dec 18, 2026, complete) |
 | `good-life-facilitation-week-1.html` | /good-life-facilitation-week-1 | Public sample of the Week 1 guide (Carl Rogers): three conditions, reading path, listening mirror, invitation |
